@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PIP",
+    "PPP"
+  ],
+  "key": {
+    "P": { "item": "minecraft:paper" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "id": "owensmods:spades_card",
+    "count": 1
+  }
+}

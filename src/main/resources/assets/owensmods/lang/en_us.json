@@ -1,3 +1,11 @@
 {
-  "item.owensmods.black_staff": "Black Staff"
+  "item.owensmods.black_staff": "Black Staff",
+  "item.owensmods.clubs_card": "Clubs Card",
+  "item.owensmods.diamonds_card": "Diamonds Card",
+  "item.owensmods.spades_card": "Spades Card",
+  "item.owensmods.hearts_card": "Hearts Card",
+  "item.owensmods.staff_of_clubs": "Staff of Clubs",
+  "item.owensmods.staff_of_diamonds": "Staff of Diamonds",
+  "item.owensmods.staff_of_spades": "Staff of Spades",
+  "item.owensmods.staff_of_hearts": "Staff of Hearts"
 }

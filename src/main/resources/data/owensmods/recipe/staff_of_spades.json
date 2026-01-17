@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C  ",
+    " B ",
+    "  B"
+  ],
+  "key": {
+    "C": { "item": "owensmods:spades_card" },
+    "B": { "item": "minecraft:polished_basalt" }
+  },
+  "result": {
+    "id": "owensmods:staff_of_spades",
+    "count": 1
+  }
+}
